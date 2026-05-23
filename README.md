@@ -1,67 +1,163 @@
+# Nekos Best Bot [ARCHIVED]
+
 <p align="center">
-  <img src="https://telegra.ph/file/e21e87a24b576dae4c38b.jpg" alt="Neko Logo">
+  <img src="https://telegra.ph/file/e21e87a24b576dae4c38b.jpg" width="220" alt="Nekos Best Bot">
 </p>
-<h1 align="center">
-  <b>Nekos-Best-Bot</b>
-</h1>
 
-## Deploy
-<p align="center"><a href="https://heroku.com/deploy?template=https://github.com/Team-Aasf/Nekos-Best-Bot"> <img src="https://img.shields.io/badge/Deploy%20To%20Heroku-black?style=for-the-badge&logo=heroku" width="220" height="38.45"/></a></p>
+<p align="center">
+  <img src="https://img.shields.io/badge/STATUS-UNMAINTAINED-red?style=for-the-badge">
+  <img src="https://img.shields.io/badge/STILL-FUNCTIONAL-success?style=for-the-badge">
+</p>
 
-<details><summary>Deploy To VPS</summary>
-<p>
-<pre>
-git clone https://github.com/Team-Aasf/Nekos-Best-Bot
+<p align="center">
+  A fun anime-themed Telegram interaction bot built using Pyrogram and the Nekos.Best API.<br>
+  Designed for casual group interactions, reaction commands, anime roleplay actions, and entertainment.
+</p>
+
+---
+
+## About This Project
+
+Nekos Best Bot was one of my older Telegram bot projects created during my early Pyrogram learning phase.
+The bot focuses on anime-style interaction commands using GIFs, videos, and images from the Nekos.Best API.
+
+This repository is now archived and no longer actively maintained, but the bot and source code are still functional for educational and personal use.
+
+The project mainly demonstrates:
+
+* Pyrogram bot development
+* API handling with Python
+* Telegram media interactions
+* Fun command-based group utilities
+* Anime reaction systems
+
+---
+
+## Features
+
+* 🎴 Anime Reaction Commands
+* 🤖 Built Fully Using Pyrogram
+* ⚡ Fast API-Based Responses
+* 🎥 GIF & Video Interactions
+* 🫂 Group Friendly Commands
+* 🌸 Anime Styled Responses
+* 🐾 Random Neko & Waifu Images
+* 🔥 Simple Deployment Support
+
+---
+
+## Available Commands
+
+```text
+/start - Start the bot
+/help - Show help menu
+
+Reaction Commands:
+/hug
+/pat
+/slap
+/kiss
+/cuddle
+/tickle
+/poke
+/bite
+/highfive
+/wave
+/thumbsup
+/stare
+/feed
+
+Expression Commands:
+/smile
+/blush
+/wink
+/pout
+/cry
+/dance
+/happy
+/bored
+/laugh
+/shrug
+/smug
+/think
+/facepalm
+/baka
+
+Image Commands:
+/waifu
+/kitsune
+/cute
+/neko
+
+Misc:
+/sleep
+```
+
+---
+
+## Environment Variables
+
+```env
+API_ID=Your Telegram API ID
+API_HASH=Your Telegram API HASH
+TOKEN=Your Telegram Bot Token
+```
+
+---
+
+## Local Deployment
+
+```bash
+git clone https://github.com/MKishoreDev/Nekos-Best-Bot
 cd Nekos-Best-Bot
-# Install Packages
-pip3 install -r requirements.txt
-# Edit `main.py` with variables as given below then run bot
-python3 -m main
-</pre>
+
+pip install -r requirements.txt
+
+python main.py
+```
+
+---
+
+## Heroku Deploy
+
+<p align="center">
+  <a href="https://heroku.com/deploy?template=https://github.com/MKishoreDev/Nekos-Best-Bot">
+    <img src="https://img.shields.io/badge/Deploy%20To%20Heroku-black?style=for-the-badge&logo=heroku">
+  </a>
 </p>
-</details>
 
-## Commands
-```
-• **Start : **`Neko start | /start To Start The Bot`
-• **Help : **`Neko help | /help To Send Help Message`
-• **Kiss : **`Neko kiss | /kiss To Kiss A Person`
-• **Highfive : **`Neko highfive | /highfive To Highfive A Person`
-• **Happy : **`Neko happy | /happy To Makes A Person Happy`
-• **Laugh : **`Neko laugh | /laugh To Makes A Person Laugh`
-• **Bite : **`Neko bite | /bite To Bite A Person`
-• **Poke : **`Neko poke | /poke To Poke A Person`
-• **Tickle : **`Neko tickle | /tickle To Tickle A Person`
-• **Wave : **`Neko wave | /wave To Wave A Person`
-• **Thumbsup : **`Neko thumbsup | /thumbsup To Thumbsup A Person`
-• **Stare : **`Neko stare | /stare To Makes A Person Stare`
-• **Cuddle : **`Neko cuddle | /cuddle To Cuddle A Person`
-• **Smile : **`Neko smile | /smile To Makes A Person Smile`
-• **Baka : **`Neko baka | /baka To Say A Person Baka`
-• **Blush : **`Neko blush | /blush To Makes A Person Blush`
-• **Think : **`Neko think | /think To Makes A Person Think`
-• **Pout : **`Neko pout | /pout To Makes A Person Pout`
-• **Facepalm : **`Neko facepalm | /facepalm To Makes A Person Facepalm`
-• **Wink : **`Neko wink | /wink To Makes A Person Wink`
-• **Smug : **`Neko smug | /smug To Makes A Person Smug`
-• **Cry : **`Neko cry | /cry To Makes A Person Cry`
-• **Dance : **`Neko dance | /dance To Makes A Person Dance`
-• **Feed : **`Neko feed | /feed To Feed A Person`
-• **Shrug : **`Neko shrug | /shrug To Shrug A Person`
-• **Bored : **`Neko bored | /bored To Makes A Person Bored`
-• **Pat : **`Neko pat | /pat To Pat A Person`
-• **Hug : **`Neko hug | /hug To Hug A Person`
-• **Slap : **`Neko slap | /slap To Slap A Person`
-• **Cute : **`Neko cute | /cute To Say Me Cute`
-• **Waifu : **`Neko waifu | /waifu To Send Random Waifu Image`
-• **Kitsune : **`Neko kitsune | /kitsune To Send Random Kitsune Image`
-• **Sleep : **`Neko sleep | /sleep To Say I Am Going To Sleep`
-• **Neko : **`Neko | /neko To Get Random Neko quotes`
-```
+---
 
-#### Credits
+## Tech Stack
 
-| <a href="https://github.com/AASFCYBERKING" target="_blank">**Kishore**</a> | <a href="https://github.com/nekos-best" target="_blank">**Nekos.Best API**</a> | 
-| :---: |:---:|
-| [![Aasf](https://avatars.githubusercontent.com/u/89995228?s=96&v=4)](https://github.com/AASFCYBERKING)    | [![Neko](https://avatars.githubusercontent.com/u/85041320?s=200&v=4)](https://github.com/nekos-best) |
-| <a href="https://github.com/Team-Aasf/Nekos-Best-Bot/commits?author=AASFCYBERKING" target="_blank">`All Code Of This Bot Is Written By Me ^_^`</a> | <a href="https://github.com/nekos-best" target="_blank">`Base Idea Of Making This Bot`</a> |
+* Python
+* Pyrogram
+* Requests
+* Nekos.Best API
+* Telegram Bot API
+
+---
+
+## Credits
+
+| Project         | Credits               |
+| --------------- | --------------------- |
+| Bot Development | Kishore (MKishoreDev) |
+| Anime Media API | Nekos.Best            |
+| Framework       | Pyrogram              |
+
+---
+
+## Project Status
+
+This repository is preserved as an archive of one of my older Telegram bot projects.
+
+While the coding style reflects an early learning phase, the bot remains a memorable project from my journey into Python automation and Telegram bot development.
+
+The repository is no longer maintained, but still works for anyone interested in experimenting with old Pyrogram-based anime interaction bots.
+
+---
+
+<p align="center">
+  Archived with nostalgia ✨
+</p>
